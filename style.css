@@ -15,17 +15,26 @@ scroll-behavior: smooth;
 }
 
 body {
-min-height: 100vh;
+    min-height: 100vh;
 
-```
-background: #05070b;
-color: #eef1f6;
+    background-color: #020307;
 
-font-family: 'Inter', sans-serif;
+    background-image:
+        radial-gradient(
+            ellipse at 75% 35%,
+            rgba(25, 42, 75, 0.16),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 15% 85%,
+            rgba(20, 30, 55, 0.12),
+            transparent 50%
+        );
 
-font-weight: 300;
-```
+    color: #ffffff;
 
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
 }
 
 a {
@@ -69,14 +78,14 @@ border-bottom: 1px solid rgba(255,255,255,0.05);
 font-family: 'Space Grotesk', sans-serif;
 
 ```
-font-size: 1.05rem;
+font-size: 1.55rem;
 
-font-weight: 500;
+font-weight: 600;
 
-letter-spacing: 0.01em;
+letter-spacing: -0.03em;
 
-white-space: nowrap;
-```
+ color: #ffffff;
+  white-space: nowrap;
 
 }
 
