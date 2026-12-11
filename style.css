@@ -186,51 +186,25 @@ PHOTO
 ========================================================= */
 
 .home-photo {
-
-```
-display: flex;
-
-justify-content: center;
-
-align-items: center;
-```
-
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.photo-placeholder {
+.profile-photo {
+    width: min(32vw, 430px);
+    aspect-ratio: 4 / 5;
 
-```
-width: min(32vw, 430px);
+    object-fit: cover;
+    object-position: center;
 
-aspect-ratio: 4 / 5;
+    border: 1px solid rgba(255,255,255,0.15);
 
-display: flex;
+    border-radius: 4px;
 
-align-items: center;
-justify-content: center;
-
-position: relative;
-
-overflow: hidden;
-
-border: 1px solid #303641;
-
-background:
-    radial-gradient(
-        circle at 50% 35%,
-        #172033,
-        #080b11 65%
-    );
-
-color: #5d6675;
-
-font-size: 0.7rem;
-
-letter-spacing: 0.18em;
-
-text-transform: uppercase;
-```
-
+    box-shadow:
+        0 20px 70px rgba(0,0,0,0.55),
+        0 0 35px rgba(55,80,130,0.10);
 }
 
 /* Subtle frame around portrait */
@@ -298,19 +272,15 @@ max-width: 900px;
 h1 span {
 
 ```
-color: #879bc5;
+color: #ffffff;
 ```
 
 }
 
 .about-text {
-
-```
-max-width: 760px;
-
-margin-top: 34px;
-```
-
+    max-width: 760px;
+    margin-top: 34px;
+    margin-bottom: 35px;
 }
 
 .about-text p {
@@ -344,32 +314,38 @@ RESEARCH BUTTON
 ========================================================= */
 
 .research-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 
-```
-display: inline-flex;
+    gap: 22px;
 
-align-items: center;
+    margin-top: 15px;
 
-gap: 18px;
+    padding: 17px 27px;
 
-margin-top: 18px;
+    border: 1px solid #59677f;
+    border-radius: 4px;
 
-padding: 12px 18px;
+    color: #ffffff;
 
-border: 1px solid #39404d;
+    font-size: 0.95rem;
+    font-weight: 500;
 
-border-radius: 3px;
+    background: rgba(35, 48, 72, 0.18);
 
-color: #dce1e9;
+    transition: all 0.3s ease;
+}
 
-font-size: 0.78rem;
+.research-button span {
+    font-size: 1.25rem;
+    color: #ffffff;
+}
 
-transition:
-    background 0.3s ease,
-    border-color 0.3s ease,
-    transform 0.3s ease;
-```
-
+.research-button:hover {
+    background: rgba(75, 100, 145, 0.22);
+    border-color: #a5b8d9;
+    transform: translateY(-3px);
 }
 
 .research-button span {
@@ -565,6 +541,13 @@ footer {
     gap: 10px;
 }
 ```
+.logo {
+    font-size: 1.15rem;
+}
 
+.profile-photo {
+    width: min(70vw, 350px);
+}
+  
 }
 
