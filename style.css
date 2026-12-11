@@ -190,7 +190,7 @@ PHOTO
     width: min(32vw, 430px);
     aspect-ratio: 4 / 5;
     object-fit: cover;
-    object-position: 70% 35%;
+    object-position: 68% 35%;
     border-radius: 8px;
     border: 1px solid rgba(255, 255, 255, 0.15);
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
