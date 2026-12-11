@@ -15,26 +15,19 @@ scroll-behavior: smooth;
 }
 
 body {
-    min-height: 100vh;
-
-    background-color: #020307;
-
-    background-image:
-        radial-gradient(
-            ellipse at 75% 35%,
-            rgba(25, 42, 75, 0.16),
-            transparent 55%
+    background:
+        linear-gradient(
+            rgba(2, 3, 8, 0.78),
+            rgba(2, 3, 8, 0.88)
         ),
-        radial-gradient(
-            ellipse at 15% 85%,
-            rgba(20, 30, 55, 0.12),
-            transparent 50%
-        );
+        url("images/CEERS.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
 
     color: #ffffff;
-
-    font-family: 'Inter', sans-serif;
-    font-weight: 300;
 }
 
 a {
