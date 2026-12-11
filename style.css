@@ -186,19 +186,13 @@ PHOTO
 }
 
 .profile-photo {
+    display: block;
     width: min(32vw, 430px);
     aspect-ratio: 4 / 5;
-
     object-fit: cover;
-    object-position: center;
-
-    border: 1px solid rgba(255,255,255,0.15);
-
-    border-radius: 4px;
-
-    box-shadow:
-        0 20px 70px rgba(0,0,0,0.55),
-        0 0 35px rgba(55,80,130,0.10);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
 }
 
 /* Subtle frame around portrait */
